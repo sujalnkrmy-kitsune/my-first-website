@@ -16,8 +16,7 @@ This project demonstrates:
 - [contact.html](contact.html) – Contact page (created on a feature branch)
 
 ## Author
-**Sujal Nakarmi**  
-Roll Number: *(replace with your roll number)*
+Sujal Nakarmi
 
 ## Live Site
 https://sujalnkrmy-kitsune.github.io/my-first-website/
