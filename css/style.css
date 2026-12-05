@@ -1,4 +1,4 @@
-/* Basic styling for my-first-website */
+/* Basic styling for my-first-website - Updated with better spacing */
 
 * {
     box-sizing: border-box;
@@ -70,4 +70,6 @@ footer {
     padding: 15px;
     color: #7f8c8d;
     font-size: 0.9em;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
 }
