@@ -17,8 +17,7 @@ This project demonstrates:
 
 ## Author
 **Sujal Nakarmi**  
-Roll Number: *(add your roll number here)*
+Roll Number: *(replace with your roll number)*
 
 ## Live Site
-After enabling GitHub Pages, the site will be available at:  
 https://sujalnkrmy-kitsune.github.io/my-first-website/
